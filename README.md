@@ -1,23 +1,37 @@
-### Hi there 👋
+# Olá, eu sou o Lucas Aquino 👋
 
-<div align="center">
-  <a href="https://github.com/LSAquino">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=lsaquino&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lsaquino&layout=compact&langs_count=7&theme=dark"/>
-</div>
-  
-  <div style="display: inline_block"><br>
-    <img align="center" alt="Lucas-Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg">
-  <img align="center" alt="Lucas-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Lucas-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Lucas-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">    
-</div>
-  
-  ##
-  
-  <div> 
-   <a href="https://api.whatsapp.com/send?phone=5531997647549" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank"></a> 
-  <a href="https://www.linkedin.com/in/lucas-aquino-01/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href = "mailto:ls2aquino10@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href = "mailto:lucas,silva22@live.com"><img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" target="_blank"></a>
-</div>
+Desenvolvedor **Full Stack** de Ipatinga, MG, com experiência profissional desde 2022 construindo aplicações web e mobile, APIs e integrações. Atualmente atuo com Java/Spring Boot, Vue.js e React, e mantenho produtos próprios em produção.
+
+🎓 Graduando em Engenharia da Computação pelo CEFET-MG, conclusão em dezembro de 2026
+💼 Aberto a oportunidades remotas como Desenvolvedor ou Engenheiro de Software
+📍 Ipatinga, MG, Brasil
+
+## 🚀 Produtos em produção
+
+### AgendaFlow
+SaaS de agendamento online para barbearias e prestadores de serviço, com página pública de agendamento, painel de gestão e planos por assinatura.
+**Stack:** Java (Spring Boot), Node.js, React, React Native, AWS, Docker, CI/CD
+🔗 [useagendaflow.com.br](https://useagendaflow.com.br)
+
+### SafeCred
+Aplicativo de gestão de empréstimos e cobranças, web e mobile, em produção.
+**Stack:** React Native, Expo, TypeScript, Supabase, PostgreSQL
+
+## 🛠️ Stack
+
+**Backend:** Java, Spring Boot, Java EE, Node.js, NestJS, PHP, Python, APIs REST, GraphQL
+**Frontend:** React, Next.js, Vue.js, Nuxt, TypeScript, JavaScript, HTML, CSS
+**Mobile:** React Native, Expo
+**Dados:** PostgreSQL, MySQL, Oracle, MongoDB, Redis, pandas, NumPy, SQL avançado
+**Infra e DevOps:** AWS, Docker, CI/CD, Vercel, Supabase
+
+## 💼 Experiência
+
+- **R2DA Tecnologias** · Desenvolvedor Full Stack (2024, atual): sistemas corporativos com Java, Spring Boot, JSF/PrimeFaces, Vue.js e React
+- **LEVTY** · Engenheiro de Software (2022 a 2023): portais e blogs de grande audiência, PHP/WordPress e JavaScript
+- **Commit Jr. (CEFET-MG)** · Desenvolvedor de Jogos (2024 a 2025): jogos com Godot e React
+
+## 📫 Contato
+
+- LinkedIn: [linkedin.com/in/lucas-aquino-01](https://www.linkedin.com/in/lucas-aquino-01/)
+- Email: ls2aquino10@gmail.com
