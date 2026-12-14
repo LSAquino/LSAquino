@@ -1,37 +1,37 @@
-# Olá, eu sou o Lucas Aquino 👋
+# Hi, I'm Lucas Aquino 👋
 
-Desenvolvedor **Full Stack** de Ipatinga, MG, com experiência profissional desde 2022 construindo aplicações web e mobile, APIs e integrações. Atualmente atuo com Java/Spring Boot, Vue.js e React, e mantenho produtos próprios em produção.
+**Full Stack Developer** based in Ipatinga, MG, Brazil, with professional experience since 2022 building web and mobile applications, APIs, and integrations. I currently work with Java/Spring Boot, Vue.js, and React, and I maintain my own products in production.
 
-🎓 Graduando em Engenharia da Computação pelo CEFET-MG, conclusão em dezembro de 2026
-💼 Aberto a oportunidades remotas como Desenvolvedor ou Engenheiro de Software
-📍 Ipatinga, MG, Brasil
+🎓 Computer Engineering student at CEFET-MG, graduating in December 2026
+💼 Open to remote opportunities as a Software Developer or Software Engineer
+📍 Ipatinga, MG, Brazil · remote
 
-## 🚀 Produtos em produção
+## 🚀 Products in production
 
 ### AgendaFlow
-SaaS de agendamento online para barbearias e prestadores de serviço, com página pública de agendamento, painel de gestão e planos por assinatura.
+Online scheduling SaaS for barbershops and service providers, with a public booking page, management dashboard, and subscription plans.
 **Stack:** Java (Spring Boot), Node.js, React, React Native, AWS, Docker, CI/CD
 🔗 [useagendaflow.com.br](https://useagendaflow.com.br)
 
 ### SafeCred
-Aplicativo de gestão de empréstimos e cobranças, web e mobile, em produção.
+Loan and collections management app for web and mobile, in production.
 **Stack:** React Native, Expo, TypeScript, Supabase, PostgreSQL
 
 ## 🛠️ Stack
 
-**Backend:** Java, Spring Boot, Java EE, Node.js, NestJS, PHP, Python, APIs REST, GraphQL
+**Backend:** Java, Spring Boot, Java EE, Node.js, NestJS, PHP, Python, REST APIs, GraphQL
 **Frontend:** React, Next.js, Vue.js, Nuxt, TypeScript, JavaScript, HTML, CSS
 **Mobile:** React Native, Expo
-**Dados:** PostgreSQL, MySQL, Oracle, MongoDB, Redis, pandas, NumPy, SQL avançado
-**Infra e DevOps:** AWS, Docker, CI/CD, Vercel, Supabase
+**Data:** PostgreSQL, MySQL, Oracle, MongoDB, Redis, pandas, NumPy, advanced SQL
+**Infrastructure and DevOps:** AWS, Docker, CI/CD, Vercel, Supabase
 
-## 💼 Experiência
+## 💼 Experience
 
-- **R2DA Tecnologias** · Desenvolvedor Full Stack (2024, atual): sistemas corporativos com Java, Spring Boot, JSF/PrimeFaces, Vue.js e React
-- **LEVTY** · Engenheiro de Software (2022 a 2023): portais e blogs de grande audiência, PHP/WordPress e JavaScript
-- **Commit Jr. (CEFET-MG)** · Desenvolvedor de Jogos (2024 a 2025): jogos com Godot e React
+- **R2DA Tecnologias** · Full Stack Developer (2024–present): corporate systems built with Java, Spring Boot, JSF/PrimeFaces, Vue.js, and React
+- **LEVTY** · Software Engineer (2022–2023): high-traffic portals and blogs built with PHP/WordPress and JavaScript
+- **Commit Jr. (CEFET-MG)** · Game Developer (2024–2025): games built with Godot and React
 
-## 📫 Contato
+## 📫 Contact
 
 - LinkedIn: [linkedin.com/in/lucas-aquino-01](https://www.linkedin.com/in/lucas-aquino-01/)
 - Email: ls2aquino10@gmail.com
