@@ -1,4 +1,4 @@
-# Hi, I'm Lucas Aquino 👋
+# Hi, I'm Lucas Aquino
 
 **Full Stack Developer** based in Ipatinga, MG, Brazil, with professional experience since 2022 building web and mobile applications, APIs, and integrations. I currently work with Java/Spring Boot, Vue.js, and React, and I maintain my own products in production.
 
